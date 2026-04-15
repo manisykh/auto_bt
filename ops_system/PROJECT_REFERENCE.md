@@ -988,3 +988,9 @@
   - current intended first baseline scope: root `.gitignore` plus `ops_system/`
   - runtime state/report outputs remain excluded by policy
   - remote target provided by user: `https://github.com/manisykh/auto_bt.git`
+- 2026-04-15: Local Git baseline capture completed.
+  - first baseline commit created: `9aab811` (`Add ops_system baseline`)
+  - remote `origin` configured to `https://github.com/manisykh/auto_bt.git`
+  - push attempt failed because HTTPS GitHub credentials were not available in the current environment:
+    - `fatal: could not read Username for 'https://github.com': No such device or address`
+  - next step is not more build work; it is authenticating GitHub access and rerunning `git push -u origin main`
