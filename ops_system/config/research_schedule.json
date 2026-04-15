@@ -1,0 +1,69 @@
+{
+  "timezone": "Asia/Seoul",
+  "daily": {
+    "enabled": true,
+    "time_kst": "01:00",
+    "primary_timeframe": "15m",
+    "shadow_timeframes": [
+      "3m",
+      "5m",
+      "30m",
+      "1h",
+      "4h",
+      "1d"
+    ],
+    "candidate_limit": 3,
+    "windows": {
+      "anchor_label": "since_manual_anchor",
+      "anchor_timestamp": "2026-04-11 18:53:00",
+      "recent_days": [
+        7,
+        14
+      ]
+    },
+    "allow_live": false
+  },
+  "weekly": {
+    "enabled": true,
+    "day_of_week": "sun",
+    "time_kst": "02:00",
+    "timeframes": [
+      "3m",
+      "5m",
+      "15m",
+      "30m",
+      "1h",
+      "4h",
+      "1d"
+    ],
+    "steps": {
+      "multi_tf_regime_audit": true,
+      "current_backtest_validation": true,
+      "validate_regime_rule_structures": true
+    },
+    "allow_live": false
+  },
+  "monthly": {
+    "enabled": true,
+    "day_of_month": 1,
+    "time_kst": "03:00",
+    "timeframes": [
+      "3m",
+      "5m",
+      "15m",
+      "30m",
+      "1h",
+      "4h",
+      "1d"
+    ],
+    "days": 365,
+    "steps": {
+      "candidate_universe_refresh": true,
+      "price_action_regime_study": true,
+      "multi_tf_regime_audit": true,
+      "current_backtest_validation": true,
+      "validate_regime_rule_structures": true
+    },
+    "allow_live": false
+  }
+}

@@ -1,0 +1,8 @@
+ccxt
+pandas
+pandas_ta
+discord-webhook
+python-dotenv
+numpy
+streamlit
+plotly

@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "max_consecutive_losses": 3,
+  "max_daily_seed_loss_pct": -5.0,
+  "max_post_apply_seed_loss_pct": -6.0,
+  "min_exit_trades_after_apply": 2,
+  "rollback_on_breach": true
+}

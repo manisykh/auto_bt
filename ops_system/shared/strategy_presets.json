@@ -1,0 +1,40 @@
+{
+    "bg__최고 수익과 MDD": {
+        "bg_tf": "15m",
+        "bg_days": 80,
+        "bg_capital": 5000,
+        "bg_criteria_radio": "복합 점수",
+        "bg_use_integrated_mode": true,
+        "bg_single_mode_type": "trend",
+        "bg_trend_strategy_key": "추세 추종/슈퍼트렌드",
+        "bg_box_strategy_key": "평균 회귀/RSI 다이버전스",
+        "bg_period": "16,14",
+        "bg_adx": "45",
+        "bg_di_gap": "5",
+        "bg_dx": "65",
+        "bg_tr_mult": "2",
+        "bg_regime_rule": "at_least_2",
+        "bg_auto_regime_defaults": true,
+        "bg_trend_tp": "1.8",
+        "bg_trend_sl": "0.8",
+        "bg_leverage": "12",
+        "bg_risk": "30.0",
+        "bg_unique_rsi_long_entry": "30,35,40",
+        "bg_unique_rsi_short_entry": "65,70,60",
+        "bg_unique_kc_multiplier": "1.5, 2.0",
+        "opt_ubr_range_bb_multiplier": "2.0",
+        "opt_ubr_range_rsi_long_entry": "30",
+        "bg_unique_div_cooldown": "10.0",
+        "bg_unique_st_multiplier": "3.0,2.0",
+        "bg_unique_div_lookback": "30.0,40",
+        "opt_ubr_range_rsi_short_entry": "65",
+        "bg_unique_div_swing_order": "3.0,2.0",
+        "bg_unique_ema_short": "9.0,12,15",
+        "bg_unique_ema_long": "21.0,35,56",
+        "_preset_meta": {
+            "saved_at": "2026-04-07 06:16:51",
+            "tab": "백그라운드 최적화",
+            "prefix": "bg"
+        }
+    }
+}

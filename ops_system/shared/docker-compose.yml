@@ -1,0 +1,23 @@
+version: '3.8'
+services:
+  trading_bot:
+    build: .
+    command: python -u trading_bot.py
+    volumes:
+      - .:/app
+    env_file: .env
+    environment:
+      - TZ=Asia/Seoul
+    restart: always
+
+  dashboard:
+    build: .
+    command: streamlit run dashboard.py --server.port=8501 --server.address=0.0.0.0
+    volumes:
+      - .:/app
+    env_file: .env
+    ports:
+      - "8501:8501"
+    environment:
+      - TZ=Asia/Seoul
+    restart: always

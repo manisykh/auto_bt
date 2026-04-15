@@ -1,0 +1,2 @@
+# Run the live risk monitor every 5 minutes.
+*/5 * * * * /bin/bash /home/ubuntu/crypto_bot/ops_system/scripts/run_live_risk_monitor.sh

@@ -1,0 +1,4 @@
+# Start the config-driven research scheduler on reboot.
+# Schedule details are controlled from ops_system/config/research_schedule.json
+# and can be edited from the Ops dashboard.
+@reboot /bin/bash /home/ubuntu/crypto_bot/ops_system/scripts/run_research_scheduler.sh

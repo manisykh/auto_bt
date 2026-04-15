@@ -1,0 +1,28 @@
+{
+  "score_weights": {
+    "since_0411_1853": 0.45,
+    "last_7d": 0.35,
+    "last_14d": 0.2
+  },
+  "score_caps": {
+    "roi_abs_cap": 20.0,
+    "profit_factor_cap": 3.0,
+    "max_drawdown_cap": 25.0,
+    "trade_count_cap": 5
+  },
+  "score_components": {
+    "roi": 0.45,
+    "profit_factor": 0.25,
+    "max_drawdown": 0.2,
+    "trade_count": 0.1
+  },
+  "eligibility": {
+    "last_7d_min_trades": 3,
+    "last_7d_min_roi": 0.0,
+    "last_7d_min_profit_factor": 1.1,
+    "last_7d_min_max_drawdown": -15.0,
+    "last_7d_min_roi_edge_vs_current": 0.0,
+    "last_7d_min_pf_edge_vs_current": 0.0,
+    "recent_window_require_edge_if_trades_exist": true
+  }
+}

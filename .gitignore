@@ -1,0 +1,44 @@
+# ops_system live/research runtime state
+ops_system/state/bot_config.json
+ops_system/state/heartbeat.json
+ops_system/state/trade_history.json
+ops_system/state/active_trades.json
+ops_system/state/balance_history.json
+ops_system/state/bot_stats.json
+ops_system/state/live_metrics_snapshot.json
+ops_system/state/deployment_history.json
+ops_system/state/strategy_analysis.json
+ops_system/state/strategy_analysis_archive.json
+ops_system/state/ui_state.json
+
+# generated state results
+ops_system/state/optimizer_progress.json
+ops_system/state/optimizer_result.json
+ops_system/state/browser_optimizer_progress.json
+ops_system/state/browser_optimizer_result.json
+ops_system/state/current_backtest_validation_result.json
+ops_system/state/multi_tf_regime_audit_result.json
+ops_system/state/candidate_universes/
+
+# shared runtime outputs
+ops_system/shared/approved_bot_config.json
+ops_system/shared/candidate_rankings.json
+
+# environment-specific config
+ops_system/config/instance_role.json
+
+# generated reports and logs
+ops_system/reports/*.json
+ops_system/reports/*.md
+ops_system/reports/*.log
+
+# legacy generated artifacts
+ops_system/legacy/
+
+# Python caches
+**/__pycache__/
+**/*.pyc
+
+# keep docs and static structure
+!ops_system/reports/.gitkeep
+!ops_system/shared/*.example.json

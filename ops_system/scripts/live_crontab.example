@@ -1,0 +1,3 @@
+# Start the live approved-config watcher on reboot.
+# Assumes server timezone is already set to Asia/Seoul.
+@reboot /bin/bash /home/ubuntu/crypto_bot/ops_system/scripts/run_approved_config_watcher.sh

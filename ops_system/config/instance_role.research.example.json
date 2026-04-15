@@ -1,0 +1,12 @@
+{
+  "instance_role": "research",
+  "instance_name": "B",
+  "base_dir": "/home/ubuntu/crypto_bot/ops_system",
+  "state_dir": "/home/ubuntu/crypto_bot/ops_system/state",
+  "reports_dir": "/home/ubuntu/crypto_bot/ops_system/reports",
+  "shared_dir": "/home/ubuntu/crypto_bot/ops_system/shared",
+  "approved_config_file": "/home/ubuntu/crypto_bot/ops_system/shared/approved_bot_config.json",
+  "candidate_rankings_file": "/home/ubuntu/crypto_bot/ops_system/shared/candidate_rankings.json",
+  "deployment_history_file": "/home/ubuntu/crypto_bot/ops_system/state/deployment_history.json",
+  "live_metrics_file": "/home/ubuntu/crypto_bot/ops_system/state/live_metrics_snapshot.json"
+}
